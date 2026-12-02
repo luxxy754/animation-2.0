@@ -181,5 +181,14 @@
   "video_id": "kEefZRQw7rw",
   "slot": 22,
   "publish_at": "2026-12-02T22:35:12Z"
+ },
+ {
+  "topic": "renting_empty_garage_absurd_price",
+  "title": "A Stranger Offered $10,000 Just to Rent Your Garage For One Night",
+  "seed": "A stranger asks to rent your empty garage for one night and offers an absurd price",
+  "date": "2026-12-02",
+  "video_id": "Z8a27kYPM_o",
+  "slot": 0,
+  "publish_at": "2026-12-03T00:14:25Z"
  }
 ]
