@@ -379,5 +379,14 @@
   "video_id": "iqP3BdY_ABk",
   "slot": 22,
   "publish_at": "2026-12-24T22:24:55Z"
+ },
+ {
+  "topic": "Lost wallet reward doubling every minute",
+  "title": "You return a lost wallet and the reward doubles every minute",
+  "seed": "You return a lost wallet and the owner offers you a reward that keeps doubling every minute",
+  "date": "2026-12-25",
+  "video_id": "vqOgUzhUSm0",
+  "slot": 16,
+  "publish_at": "2026-12-25T16:59:04Z"
  }
 ]
