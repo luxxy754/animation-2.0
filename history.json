@@ -415,5 +415,14 @@
   "video_id": "e14tMHnHbAs",
   "slot": 0,
   "publish_at": "2026-12-29T00:16:25Z"
+ },
+ {
+  "topic": "Neighbourhood mass house sale mystery",
+  "title": "Why is every house on your street suddenly for sale?",
+  "seed": "You wake up and every neighbour on your street has a for-sale sign except you",
+  "date": "2026-12-29",
+  "video_id": "uz3c8bcKMa8",
+  "slot": 20,
+  "publish_at": "2026-12-29T20:42:42Z"
  }
 ]
