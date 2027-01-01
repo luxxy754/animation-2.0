@@ -442,5 +442,14 @@
   "video_id": "GwL0XzIkMII",
   "slot": 18,
   "publish_at": "2026-12-31T18:16:20Z"
+ },
+ {
+  "topic": "Envelope with tomorrow's date paradox",
+  "title": "You Find A Letter From Tomorrow In Your Mailbox",
+  "seed": "You find a sealed envelope in your mailbox addressed to you with tomorrow's date on it",
+  "date": "2027-01-01",
+  "video_id": "_W6wvF-bO-o",
+  "slot": 16,
+  "publish_at": "2027-01-02T16:15:05Z"
  }
 ]
